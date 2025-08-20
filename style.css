@@ -1,0 +1,71 @@
+.u{
+    text-align: center;
+    font-size: x-large;
+    font-weight: bold;
+    border-radius: 20px;
+    background-color: darkgray;
+    border: 2px solid red;
+}
+.abu{
+    color: red;
+}
+.i1{
+    color: red;
+}
+.i2{
+    color: yellow;
+}
+.i3{
+    color: green;
+}
+.i4{
+    color: darkgray;
+}
+.in{
+    color: green;
+
+}
+table {
+    border-collapse: collapse;
+    width: 100%;
+    text-align: center;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+}
+th, td {
+    border: 2px solid black;
+    padding: 8px;
+}
+thead th {
+    background-color: yellow;
+    color: red;
+    font-size: 18px;
+}
+tbody td {
+    background-color: rgb(180, 130, 255);
+    color: white;
+}
+tbody td:first-child {
+    color: white;
+    background-color: green;
+}
+tbody td:last-child {
+    color: red;
+}
+.container{
+    width: 500px;
+    height: 300px;
+    position: relative;
+    overflow: hidden;
+}
+.container img{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+}
+button{
+    text-align: center;
+    color: white;
+    background-color: green;
+}
